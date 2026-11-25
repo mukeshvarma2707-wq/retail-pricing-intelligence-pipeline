@@ -1,0 +1,40 @@
+[
+  {
+    "sku_id": "SMART_IP17PM_256_SLV",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 Pro Max 256GB Silver",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-pro-max-256gb-silver-/p/317432",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-256-gb-silver-mff2dr-9387381"
+    }
+  },
+  {
+    "sku_id": "APPL_BOSCH_9KG_FL",
+    "category": "Home Appliance",
+    "brand": "Bosch",
+    "product_name": "Bosch 9 Kg Front Load Washing Machine (WGA244ZTIN)",
+    "urls": {
+      "Croma": "https://www.croma.com/bosch-9-kg-fully-automatic-front-load-washing-machine-series-6-wga244ztin-anti-wrinkle-feature-black-grey-/p/308293",
+      "Reliance Digital": "https://www.reliancedigital.in/product/bosch-9-kg-fully-automatic-front-loading-washing-machine-black-grey-wga244ztin-ly4e6h-7724948"
+    }
+  },
+  {
+    "sku_id": "APPL_VOLTAS_15T_3S_AC",
+    "category": "Home Appliance",
+    "brand": "Voltas",
+    "product_name": "Voltas 1.5 Ton 3 Star Inverter Split AC (183INV)",
+    "urls": {
+      "Croma": "https://www.croma.com/voltas-183inv-vertis-ai-zest-gold-convertible-1-5-ton-3-star-inverter-split-ac-with-hidden-display-2026-model-copper-condenser-4504075-/p/321286"
+    }
+  },
+  {
+    "sku_id": "SMART_SAM_ZFOLD8_256",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "product_name": "Samsung Galaxy Z Fold8 5G 256GB Graphite",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-galaxy-z-fold8-5g-12gb-ram-256gb-graphite-/p/325177"
+    }
+  }
+]

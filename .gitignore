@@ -1,0 +1,31 @@
+# Secrets & Environment Variables (CRITICAL - never push Neon DB credentials)
+.env
+.env.*
+*.pem
+*.key
+
+# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# dbt Core Artifacts & Logs (we will add dbt in the next phase)
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+profiles.yml
+
+# Power BI Temporary / Lock Files (keep .pbix, ignore lock/cache files)
+*.pbix.lock
+~$*.pbix
+
+# OS & Editor Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
