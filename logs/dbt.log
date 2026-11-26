@@ -1,0 +1,122 @@
+[0m23:07:49.520156 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027814F8EDE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027817803140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000278179631D0>]}
+
+
+============================== 23:07:49.536400 | f3de28e6-0640-4a38-b9f6-f5f40d523ee7 ==============================
+[0m23:07:49.536400 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m23:07:49.539949 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\mukesh varma\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init dbt_project', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m23:07:49.539949 [debug] [MainThread]: Tracking: tracking
+[0m23:07:49.602092 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\mukesh varma\.dbt
+[0m23:07:49.602092 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m23:07:49.605404 [debug] [MainThread]: Command `dbt init` succeeded at 23:07:49.605404 after 0.36 seconds
+[0m23:07:49.605404 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000278195FFEF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002781722E2A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027819643140>]}
+[0m23:07:49.605404 [debug] [MainThread]: Flushing usage events
+[0m23:07:50.841220 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:09:12.307553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000297FEA96ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002978121F110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000297FF6D65A0>]}
+
+
+============================== 22:09:12.367424 | 9bf22c39-0184-43e5-801b-998f2934abdf ==============================
+[0m22:09:12.367424 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:09:12.367424 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\mukesh varma\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init dbt_project', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m22:09:12.370160 [debug] [MainThread]: Tracking: tracking
+[0m22:09:12.447338 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m22:09:12.451775 [debug] [MainThread]: Command `dbt init` succeeded at 22:09:12.447338 after 0.41 seconds
+[0m22:09:12.451775 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029782D958B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029782FDEED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002978133C560>]}
+[0m22:09:12.451775 [debug] [MainThread]: Flushing usage events
+[0m22:09:13.897439 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:10:05.133850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A42E5EBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A44AFEC60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A44AFE780>]}
+
+
+============================== 22:10:05.141940 | ec0eb553-961f-491a-aea7-8f262d07a8a3 ==============================
+[0m22:10:05.141940 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:10:05.141940 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\mukesh varma\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init dbt_project', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m22:10:05.141940 [debug] [MainThread]: Tracking: tracking
+[0m22:10:05.197519 [debug] [MainThread]: Starter project path: E:\Data_retail_project\venv\Lib\site-packages\dbt\include\starter_project
+[0m22:10:05.241760 [info ] [MainThread]: Setting up your profile.
+[0m22:16:02.714661 [info ] [MainThread]: Profile dbt_project written to C:\Users\mukesh varma\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:16:02.729401 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:16:02.734695 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:16:02.734695 [info ] [MainThread]: python version: 3.12.8
+[0m22:16:02.738162 [info ] [MainThread]: python path: E:\Data_retail_project\venv\Scripts\python.exe
+[0m22:16:02.738162 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m22:16:02.840528 [info ] [MainThread]: Using profiles dir at C:\Users\mukesh varma\.dbt
+[0m22:16:02.842538 [info ] [MainThread]: Using profiles.yml file at C:\Users\mukesh varma\.dbt\profiles.yml
+[0m22:16:02.842538 [info ] [MainThread]: Using dbt_project.yml file at E:\Data_retail_project\retail-pricing-intelligence-pipeline\dbt_project\dbt_project.yml
+[0m22:16:02.844549 [info ] [MainThread]: adapter type: postgres
+[0m22:16:02.844549 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:16:02.992589 [info ] [MainThread]: Configuration:
+[0m22:16:02.994604 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:16:02.994604 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:16:02.994604 [info ] [MainThread]: Required dependencies:
+[0m22:16:02.994604 [debug] [MainThread]: Executing "git --help"
+[0m22:16:03.110627 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:16:03.110627 [debug] [MainThread]: STDERR: "b''"
+[0m22:16:03.114463 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:16:03.114463 [info ] [MainThread]: Connection:
+[0m22:16:03.114463 [info ] [MainThread]:   host: ep-twilight-thunder-bd97j0yl-pooler.c-8.us-east-2.aws.neon.tech
+[0m22:16:03.114463 [info ] [MainThread]:   port: 5432
+[0m22:16:03.114463 [info ] [MainThread]:   user: mukesh_varma_
+[0m22:16:03.114463 [info ] [MainThread]:   database: neondb
+[0m22:16:03.114463 [info ] [MainThread]:   schema: analytics
+[0m22:16:03.114463 [info ] [MainThread]:   connect_timeout: 10
+[0m22:16:03.114463 [info ] [MainThread]:   role: None
+[0m22:16:03.114463 [info ] [MainThread]:   search_path: None
+[0m22:16:03.122572 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:16:03.122572 [info ] [MainThread]:   sslmode: None
+[0m22:16:03.124591 [info ] [MainThread]:   sslcert: None
+[0m22:16:03.125798 [info ] [MainThread]:   sslkey: None
+[0m22:16:03.127808 [info ] [MainThread]:   sslrootcert: None
+[0m22:16:03.127808 [info ] [MainThread]:   application_name: dbt
+[0m22:16:03.127808 [info ] [MainThread]:   autocommit: False
+[0m22:16:03.129816 [info ] [MainThread]:   retries: 1
+[0m22:16:03.131639 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:16:03.898116 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:16:09.860728 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:16:09.860728 [debug] [MainThread]: On debug: select 1 as id
+[0m22:16:09.860728 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:16:12.514459 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "ep-twilight-thunder-bd97j0yl-pooler.c-8.us-east-2.aws.neon.tech" (77.112.129.102), port 5432 failed: ERROR:  password authentication failed for user 'mukesh_varma_'
+connection to server at "ep-twilight-thunder-bd97j0yl-pooler.c-8.us-east-2.aws.neon.tech" (77.112.129.102), port 5432 failed: ERROR:  connection is insecure (try using `sslmode=require`)
+
+[0m22:16:14.755672 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m22:16:14.756354 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m22:16:14.756354 [debug] [MainThread]: On debug: No close available on handle
+[0m22:16:14.756354 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m22:16:14.760502 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:16:14.762239 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "ep-twilight-thunder-bd97j0yl-pooler.c-8.us-east-2.aws.neon.tech" (77.112.129.102), port 5432 failed: ERROR:  password authentication failed for user 'mukesh_varma_'
+  connection to server at "ep-twilight-thunder-bd97j0yl-pooler.c-8.us-east-2.aws.neon.tech" (77.112.129.102), port 5432 failed: ERROR:  connection is insecure (try using `sslmode=require`)
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:16:14.762239 [info ] [MainThread]: Your new dbt project "dbt_project" was created!
+Initialized new project in E:\Data_retail_project\retail-pricing-intelligence-pipeline\dbt_project\dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:16:14.764430 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m22:16:14.764430 [debug] [MainThread]: Command `dbt init` succeeded at 22:16:14.764430 after 369.88 seconds
+[0m22:16:14.764430 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:16:14.764430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A4515F740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A47725010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A44B2C380>]}
+[0m22:16:14.764430 [debug] [MainThread]: Flushing usage events
+[0m22:16:15.934550 [debug] [MainThread]: An error was encountered while trying to flush usage events

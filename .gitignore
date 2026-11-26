@@ -18,7 +18,7 @@ __pycache__/
 dbt_project/target/
 dbt_project/dbt_packages/
 dbt_project/logs/
-profiles.yml
+
 
 # Power BI Temporary / Lock Files (keep .pbix, ignore lock/cache files)
 *.pbix.lock
