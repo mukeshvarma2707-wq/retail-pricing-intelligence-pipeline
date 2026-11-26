@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: fct_competitor_parity
+    description: "Daily cross-retailer price parity, bank offer impact, and stockout fact table."
+    columns:
+      - name: sku_id
+        tests:
+          - not_null
+      - name: retailer
+        tests:
+          - not_null
+      - name: effective_price
+        tests:
+          - not_null

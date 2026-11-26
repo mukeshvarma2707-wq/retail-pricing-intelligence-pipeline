@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: raw_retail
+    schema: raw
+    tables:
+      - name: daily_price_snapshots

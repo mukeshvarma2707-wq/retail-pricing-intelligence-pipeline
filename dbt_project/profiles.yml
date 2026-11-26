@@ -1,0 +1,13 @@
+dbt_project:
+  outputs:
+    prod:
+      dbname: neondb
+      host: "{{ env_var('DBT_HOST') }}"
+      pass: "{{ env_var('DBT_PASS') }}"
+      port: 5432
+      schema: analytics
+      sslmode: require
+      threads: 4
+      type: postgres
+      user: "{{ env_var('DBT_USER') }}"
+  target: prod
