@@ -10,6 +10,95 @@
     }
   },
   {
+    "sku_id": "SMART_APL_IP17_256_BLK",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 256GB Black",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-256gb-black-/p/324530",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-256-gb-black-mff8ru-9391619"
+    }
+  },
+  {
+    "sku_id": "SMART_SAM_S25_256_NVY",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "product_name": "Samsung Galaxy S25 5G 256GB Navy",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-navy-/p/309115",
+      "Reliance Digital": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-navy-mobile-phone-m6ao1k-8852481"
+    }
+  },
+  {
+    "sku_id": "SMART_SAM_ZFOLD8_256",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "product_name": "Samsung Galaxy Z Fold8 5G 256GB Graphite",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-galaxy-z-fold8-5g-12gb-ram-256gb-graphite-/p/325177"
+    }
+  },
+  {
+    "sku_id": "SMART_OP_CE6LITE_128",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "product_name": "OnePlus Nord CE6 Lite 5G 128GB Hyper Black",
+    "urls": {
+      "Croma": "https://www.croma.com/oneplus-nord-ce6-lite-5g-8gb-ram-128gb-hyper-black-/p/322994",
+      "Reliance Digital": "https://www.reliancedigital.in/product/oneplus-nord-ce6-lite-5g-128-gb-8-gb-ram-hyper-black-mobile-phone-mov48v-10057351"
+    }
+  },
+  {
+    "sku_id": "SMART_VIVO_V80_128",
+    "category": "Smartphone",
+    "brand": "Vivo",
+    "product_name": "Vivo V80 5G 128GB Sunrise Anthem",
+    "urls": {
+      "Croma": "https://www.croma.com/vivo-v80-5g-8gb-ram-128gb-sunrise-anthem-/p/326834",
+      "Reliance Digital": "https://www.reliancedigital.in/product/vivo-v80-5g-128-gb-8-gb-ram-sunrise-anthem-mobile-phone-muzcr6-10770997"
+    }
+  },
+  {
+    "sku_id": "SMART_OPPO_K14X_128",
+    "category": "Smartphone",
+    "brand": "OPPO",
+    "product_name": "OPPO K14x 5G 128GB Prism Violet",
+    "urls": {
+      "Croma": "https://www.croma.com/oppo-k14x-5g-4gb-ram-128gb-prism-violet-/p/325267",
+      "Reliance Digital": "https://www.reliancedigital.in/product/oppo-k14x-5g-128-gb-4-gb-ram-prism-violet-mobile-phone-mljfiy-9902133"
+    }
+  },
+  {
+    "sku_id": "LAPT_HP_VICTUS_R7_3050",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15 Ryzen 7 7445HS RTX 3050 Gaming Laptop",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-amd-ryzen-7-7445hs-gaming-laptop-12gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-fhd-ips-display-nvidia-geforce-rtx-3050-ms-office-home-2024-mica-silver-2-29-kg-/p/324511",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-15-fa2654tx-gaming-laptop-amd-ryzen-7-7445hs12-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homefull-hd-396-cm-156-inch-ms5r48-10328980"
+    }
+  },
+  {
+    "sku_id": "TAB_LENOVO_IDEATAB_11",
+    "category": "Tablet",
+    "brand": "Lenovo",
+    "product_name": "Lenovo Idea Tab 11-inch 6GB/128GB Luna Grey",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-idea-tab-wi-fi+5g-android-tablet-11-inch-6gb-ram-128gb-rom-luna-grey-/p/326483",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-idea-tab-2794-cm-11-inch-wi-fi-tablet-with-pen-128-gb-6-gb-ram-luna-grey-zafr1126in-mtmrjp-10598710"
+    }
+  },
+  {
+    "sku_id": "TV_SAM_55_4K_TIZEN",
+    "category": "Television",
+    "brand": "Samsung",
+    "product_name": "Samsung 55-inch Crystal 4K Ultra HD Smart TV",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-u7900h-138-cm-55-inch-4-star-4k-ultra-hd-led-smart-tizen-tv-with-google-voice-assistant-2026-model-/p/327006",
+      "Reliance Digital": "https://www.reliancedigital.in/product/samsung-138-cm-55-inches-crystal-4k-ultra-hd-smart-led-tv-black-ua55ue81afulxl-mcxako-9285126"
+    }
+  },
+  {
     "sku_id": "APPL_BOSCH_9KG_FL",
     "category": "Home Appliance",
     "brand": "Bosch",
@@ -25,16 +114,28 @@
     "brand": "Voltas",
     "product_name": "Voltas 1.5 Ton 3 Star Inverter Split AC (183INV)",
     "urls": {
-      "Croma": "https://www.croma.com/voltas-183inv-vertis-ai-zest-gold-convertible-1-5-ton-3-star-inverter-split-ac-with-hidden-display-2026-model-copper-condenser-4504075-/p/321286"
+      "Croma": "https://www.croma.com/voltas-183inv-vertis-ai-zest-gold-convertible-1-5-ton-3-star-inverter-split-ac-with-hidden-display-2026-model-copper-condenser-4504075-/p/321286",
+      "Reliance Digital": "https://www.reliancedigital.in/product/jss-voltas-sac-15t-3s-inv-ver-zest-ai-gold-mmm29c-9982593"
     }
   },
   {
-    "sku_id": "SMART_SAM_ZFOLD8_256",
-    "category": "Smartphone",
-    "brand": "Samsung",
-    "product_name": "Samsung Galaxy Z Fold8 5G 256GB Graphite",
+    "sku_id": "APPL_HAIER_520L_FRIDGE",
+    "category": "Home Appliance",
+    "brand": "Haier",
+    "product_name": "Haier 520L Frost-Free Side-by-Side Refrigerator (HRB-600IS)",
     "urls": {
-      "Croma": "https://www.croma.com/samsung-galaxy-z-fold8-5g-12gb-ram-256gb-graphite-/p/325177"
+      "Croma": "https://www.croma.com/haier-lumiere-520-litres-3-star-frost-free-french-door-smart-wifi-enabled-refrigerator-with-colorful-digital-display-panel-hrb-600is-inox-steel-/p/313897",
+      "Reliance Digital": "https://www.reliancedigital.in/product/haier-520-l-4-door-side-by-side-refrigerator-with-85percent-convertible-fridge-space-and-expert-inverter-technology-hrb-600is-inox-steel-mav267-9209804"
+    }
+  },
+  {
+    "sku_id": "PERS_PHILIPS_TRIMMER",
+    "category": "Personal Care",
+    "brand": "Philips",
+    "product_name": "Philips 3000 Series Multi-Grooming Trimmer Kit",
+    "urls": {
+      "Croma": "https://www.croma.com/philips-3000-series-8-in-1-rechargeable-cordless-multipurpose-trimmer-for-face-body-and-intimate-areas-for-men-60mins-runtime-self-sharpening-blades-black-/p/319937",
+      "Reliance Digital": "https://www.reliancedigital.in/product/philips-mg393115-10-in-1-multi-grooming-kit-mnfyrj-10002759"
     }
   }
 ]
