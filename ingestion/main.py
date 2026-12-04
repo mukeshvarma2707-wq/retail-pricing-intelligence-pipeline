@@ -20,7 +20,7 @@ def run_pipeline():
             if snapshot:
                 valid_snapshots.append(snapshot)
             # Polite random delay between requests (2 to 5 seconds)
-            time.sleep(random.uniform(2.0, 5.0))
+            time.sleep(random.uniform(1.2, 2.8))
 
     insert_snapshots(valid_snapshots)
     print(f"\n🎉 Pipeline finished! Successfully stored {len(valid_snapshots)} snapshots.")

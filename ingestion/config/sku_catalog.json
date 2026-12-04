@@ -137,5 +137,115 @@
       "Croma": "https://www.croma.com/philips-3000-series-8-in-1-rechargeable-cordless-multipurpose-trimmer-for-face-body-and-intimate-areas-for-men-60mins-runtime-self-sharpening-blades-black-/p/319937",
       "Reliance Digital": "https://www.reliancedigital.in/product/philips-mg393115-10-in-1-multi-grooming-kit-mnfyrj-10002759"
     }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2197TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15-fa2197TX Intel Core i5 13th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD Display, NVIDIA GeForce RTX 3050, Performance Blue, 2.29 KG)",
+    "match_method": "model_code:15-FA2197TX",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2197tx-intel-core-i5-13th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-display-nvidia-geforce-rtx-3050-performance-blue-2-29-kg-/p/318674",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-15-fa2197tx-gaming-laptop-intel-core-i5-13420h16-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homems-office-home-2024full-hd-3962-cm-156-inch-performance-blue-chrome-logo-mghwdv-9531382"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2104TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15-fa2104TX Intel Core i7 13th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz IPS Full HD Display, NVIDIA GeForce RTX 4050, Mica Silver, 2.29 KG)",
+    "match_method": "model_code:15-FA2104TX",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2104tx-intel-core-i7-13th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-ips-full-hd-display-nvidia-geforce-rtx-4050-mica-silver-2-29-kg-/p/316419",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fa2104tx-gaming-laptop-intel-core-i7-13620h-processor16-gb-512-gb-ssd6-gb-nvidia-geforce-rtx-4050windows-11-homewindows-11-homems-office-home-2024full-hd-3962-cm-156-inch-mica-silver-mw1zo4-10827119"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FB3124AX_AM",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15-fb3124AX AMD Ryzen 7 Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD Display, NVIDIA GeForce RTX 4050, MS Office Home 2024, Performance Blue, 2.29 KG)",
+    "match_method": "model_code:15-FB3124AX",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fb3124ax-amd-ryzen-7-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-display-nvidia-geforce-rtx-4050-ms-office-home-2024-performance-blue-2-29-kg-/p/316415",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fb3124ax-gaming-laptop-amd-ryzen-7-7445h16-gb-512-gb-ssd6-gb-nvidia-geforce-rtx-4050-windows-11-homems-office-home-2024-1-year-m365-basicfull-hd-3962-cm-156-inch-performance-blue-me6s3f-9320856"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2680TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15-fa2680TX Intel Core 5 Gaming Laptop (12GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 3050, MS Office Home 2024, Mica Silver, 2.29 KG)",
+    "match_method": "model_code:15-FA2680TX",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2680tx-intel-core-5-gaming-laptop-12gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-3050-ms-office-home-2024-mica-silver-2-29-kg-/p/326935",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-15-fa2680tx-gaming-laptop-intel-core-5-210h12-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-mica-silver-mvqizo-10800016"
+    }
+  },
+  {
+    "sku_id": "AUTO_LENO_LENOVO_LOQ_15ARP10E_AMD_",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "product_name": "Lenovo LOQ 15ARP10E AMD Ryzen 7 170 Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 4GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 3050A, MS Office Home 2024, Luna Grey, 1.8 KG)",
+    "match_method": "model_code:15ARP10E",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-loq-15arp10e-amd-ryzen-7-170-gaming-laptop-16gb-512gb-ssd-windows-11-home-4gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-3050a-ms-office-home-2024-luna-grey-1-8-kg-/p/323036",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-loq-15arp10e-83s00074in-standard-laptop-amd-ryzen-7-7735hs16-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homemsoffice-home-student-2024full-hd-396-cm-156-inch-luna-grey-mocu27-10045049"
+    }
+  },
+  {
+    "sku_id": "AUTO_LENO_LENOVO_LOQ_15IRX9_INTEL_",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "product_name": "Lenovo LOQ 15IRX9 Intel Core i7 14th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 4050, MS Office Home 2024, Luna Grey, 2.38 KG)",
+    "match_method": "model_code:15IRX9",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-loq-15irx9-intel-core-i7-14th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-4050-ms-office-home-2024-luna-grey-2-38-kg-/p/327139",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-loq-15irx9-83dv01jxin-gaming-laptop-intel-core-i5-13450hx16-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-luna-grey-mtty90-10608317"
+    }
+  },
+  {
+    "sku_id": "AUTO_LENO_LENOVO_LOQ_15IAX9_INTEL_",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "product_name": "Lenovo LOQ 15IAX9 Intel Core i5 13th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 4GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 3050A, MS Office 2024, Luna Grey, 2.38 KG)",
+    "match_method": "model_code:15IAX9",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-loq-15iax9-intel-core-i5-13th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-4gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-3050a-ms-office-2024-luna-grey-2-38-kg-/p/322449",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-loq-15iax9-standard-laptop-intel-core-i5-12450hx16-gb512-gb-ssd6-gb-geforce-rtx-3050msofficefull-hd-3962-cm-156-inch-luna-grey-m6qgqw-8866466"
+    }
+  },
+  {
+    "sku_id": "AUTO_LENO_LENOVO_LOQ_15IRX10_INTEL",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "product_name": "Lenovo LOQ 15IRX10 Intel Core i7 13th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 8GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GefORCE RTX 5050, MS Office Home 2024, Luna Grey, 2.38 KG)",
+    "match_method": "model_code:15IRX10",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-loq-15irx10-intel-core-i7-13th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-8gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-5050-ms-office-home-2024-luna-grey-2-38-kg-/p/322285",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-loq-15irx10-83je01kfin-standard-laptop-intel-core-i7-14700hx16-gb512-gb-ssd8-5060nvidia-geforce-rtx-5060-8gb-gddr7-graphicswindows-11office-home-2024-lenovo-ai-nowfhd-3962-cm-156-inch-luna-grey-mqrwyx-10202410"
+    }
+  },
+  {
+    "sku_id": "AUTO_BOSC_BOSCH_8_KG_FULLY_AUTOMAT",
+    "category": "Home Appliance",
+    "brand": "Bosch",
+    "product_name": "BOSCH 8 kg Fully Automatic Front Load Washing Machine (Series 6, WGA1320SIN, Auto Stain Removal, Silver)",
+    "match_method": "model_code:WGA1320SIN",
+    "urls": {
+      "Croma": "https://www.croma.com/bosch-8-kg-fully-automatic-front-load-washing-machine-series-6-wga1320sin-auto-stain-removal-silver-/p/300098",
+      "Reliance Digital": "https://www.reliancedigital.in/product/bosch-8-kg-fully-automatic-front-loading-silver-wga1320sin-loswf9-7534797"
+    }
+  },
+  {
+    "sku_id": "AUTO_BOSC_BOSCH_9_KG_5_STAR_FULLY_",
+    "category": "Home Appliance",
+    "brand": "Bosch",
+    "product_name": "Bosch 9 kg 5 Star Fully Automatic Front Load Washing Machine (Series 6, WGA1420SIN, Eco Silence Drive, Graphite)",
+    "match_method": "model_code:WGA1420SIN",
+    "urls": {
+      "Croma": "https://www.croma.com/bosch-9-kg-5-star-fully-automatic-front-load-washing-machine-series-6-wga1420sin-eco-silence-drive-graphite-/p/322020",
+      "Reliance Digital": "https://www.reliancedigital.in/product/bosch-9-kg-front-load-fully-automatic-washing-machine-white-wga1420sin-lpsdxg-7534926"
+    }
   }
 ]

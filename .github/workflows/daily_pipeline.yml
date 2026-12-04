@@ -2,41 +2,92 @@ name: Daily Retail Price & Inventory ELT Pipeline
 
 on:
   schedule:
-    # Runs twice daily at 08:30 AM IST (03:00 UTC) and 08:30 PM IST (15:00 UTC)
-    - cron: '0 3,15 * * *'
+    - cron: '0 2,14 * * *'   # Twice daily at 02:00 & 14:00 UTC
+    - cron: '0 2 * * 0'      # Weekly catalog discovery on Sundays at 02:00 UTC
   workflow_dispatch:
+    inputs:
+      run_discovery:
+        description: 'Run autonomous SKU discovery before scraping?'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write  # Needed so the discovery job can commit updated sku_catalog.json
 
 jobs:
-  elt-pipeline:
+  discover-skus:
     runs-on: ubuntu-latest
-
+    if: github.event.schedule == '0 2 * * 0' || github.event.inputs.run_discovery == 'true'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
-      - name: Install Python & dbt dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
 
-      - name: Extract & Load Raw Snapshots (Python + Pydantic -> Neon)
+      - name: Run Autonomous SKU Discovery Agent
+        run: python -m ingestion.discovery_agent
+
+      - name: Commit newly discovered SKU pairs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ingestion/config/sku_catalog.json
+          git diff --staged --quiet || git commit -m "chore(catalog): auto-discover new cross-retailer SKU pairs"
+          git push
+
+  extract-and-load:
+    needs: discover-skus
+    if: always() && (needs.discover-skus.result == 'success' || needs.discover-skus.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main  # Ensures it pulls the fresh sku_catalog.json commit if discovery ran
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Scraper & Load to Neon PostgreSQL
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m ingestion.main
+
+  transform-and-test:
+    needs: extract-and-load
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dbt-postgres
+        run: pip install dbt-postgres
+
+      - name: Run dbt Build (Models + Tests)
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: |
-          python -m ingestion.main
-
-      - name: Transform & Test Warehouse Models (dbt Core)
-        working-directory: ./dbt_project
-        env:
-          DBT_PROFILES_DIR: .
-          DBT_HOST: ${{ secrets.DBT_HOST }}
-          DBT_USER: ${{ secrets.DBT_USER }}
-          DBT_PASS: ${{ secrets.DBT_PASS }}
-        run: |
+          python -c "import os, urllib.parse as u; p=u.urlparse(os.environ['DATABASE_URL']); print(f'DBT_HOST={p.hostname}\nDBT_USER={p.username}\nDBT_PASS={p.password}\nDBT_DBNAME={p.path.lstrip(\"/\")}\n')" >> $GITHUB_ENV
+          cd dbt_project
+          dbt deps || true
           dbt build
