@@ -247,5 +247,170 @@
       "Croma": "https://www.croma.com/bosch-9-kg-5-star-fully-automatic-front-load-washing-machine-series-6-wga1420sin-eco-silence-drive-graphite-/p/322020",
       "Reliance Digital": "https://www.reliancedigital.in/product/bosch-9-kg-front-load-fully-automatic-washing-machine-white-wga1420sin-lpsdxg-7534926"
     }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_256GB_LA",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 (256GB, Lavender)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-256gb-lavender-/p/324465",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-256-gb-lavender-mff8ry-9391624"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_256GB_WH",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 (256GB, White)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-256gb-white-/p/324533",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-256-gb-white-mff8s2-9391633"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_256GB_MI",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 (256GB, Mist Blue)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-256gb-mist-blue-/p/324462",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-256-gb-mist-blue-mff8s5-9391645"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_PRO_256G",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 Pro (256GB, Cosmic Orange)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-pro-256gb-cosmic-orange-/p/317417",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-pro-256-gb-cosmic-orange-mff5yc-9388032"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_PRO_MAX_",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 Pro Max (256GB, Cosmic Orange)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-pro-max-256gb-cosmic-orange-/p/317434",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-256-gb-cosmic-orange-mff2f0-9387382"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_PRO_1TB_",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 Pro (1TB, Silver)",
+    "match_method": "fuzzy:93.5",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-pro-1tb-silver-/p/317426",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-pro-512-gb-silver-mff5z3-9388047"
+    }
+  },
+  {
+    "sku_id": "AUTO_APPL_APPLE_IPHONE_17_256GB_SA",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "product_name": "Apple iPhone 17 (256GB, Sage)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/apple-iphone-17-256gb-sage-/p/324468",
+      "Reliance Digital": "https://www.reliancedigital.in/product/apple-iphone-17-256-gb-sage-mff8s3-9391641"
+    }
+  },
+  {
+    "sku_id": "AUTO_SAMS_SAMSUNG_GALAXY_S25_5G_12",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "product_name": "SAMSUNG Galaxy S25 5G (12GB RAM, 256GB, Icyblue)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-icyblue-/p/313341",
+      "Reliance Digital": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-blue-mobile-phone-m69df8-8850621"
+    }
+  },
+  {
+    "sku_id": "AUTO_SAMS_SAMSUNG_GALAXY_S25_FE_5G",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "product_name": "SAMSUNG Galaxy S25 FE 5G (8GB RAM, 512GB, Navy)",
+    "match_method": "fuzzy:88.6",
+    "urls": {
+      "Croma": "https://www.croma.com/samsung-galaxy-s25-fe-5g-8gb-ram-512gb-navy-/p/318751",
+      "Reliance Digital": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-128-gb-12-gb-ram-navy-mobile-phone-m8ir0p-8983118"
+    }
+  },
+  {
+    "sku_id": "AUTO_ONEP_ONEPLUS_NORD_CE6_LITE_5G",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "product_name": "OnePlus Nord CE6 Lite 5G (8GB RAM, 256GB, Hyper Black)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/oneplus-nord-ce6-lite-5g-8gb-ram-256gb-hyper-black-/p/322995",
+      "Reliance Digital": "https://www.reliancedigital.in/product/oneplus-nord-ce6-lite-5g-256-gb-8-gb-ram-hyper-black-mobile-phone-mov48v-10057349"
+    }
+  },
+  {
+    "sku_id": "AUTO_ONEP_ONEPLUS_NORD_CE6_5G_8GB_",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "product_name": "OnePlus Nord CE6 5G (8GB RAM, 256GB, Pitch Black)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/oneplus-nord-ce6-5g-8gb-ram-256gb-pitch-black-/p/323002",
+      "Reliance Digital": "https://www.reliancedigital.in/product/oneplus-nord-ce6-5g-256-gb-8-gb-ram-pitch-black-mobile-phone-mov48u-10057350"
+    }
+  },
+  {
+    "sku_id": "AUTO_ONEP_ONEPLUS_NORD_6_5G_8GB_RA",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "product_name": "OnePlus Nord 6 5G (8GB RAM, 256GB, Fresh Mint)",
+    "match_method": "fuzzy:100.0",
+    "urls": {
+      "Croma": "https://www.croma.com/oneplus-nord-6-5g-8gb-ram-256gb-fresh-mint-/p/322986",
+      "Reliance Digital": "https://www.reliancedigital.in/product/oneplus-nord-6-5g-256-gb-8-gb-ram-fresh-mint-mobile-phone-moiium-10047667"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2558TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15-fa2558TX Intel Core 5 Gaming Laptop (24GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 3050, MS Office Home 2024, Performance Blue, 2.29 KG)",
+    "match_method": "fuzzy:82.7",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2558tx-intel-core-5-gaming-laptop-24gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-3050-ms-office-home-2024-performance-blue-2-29-kg-/p/321343",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fa2508tx-gaming-laptop-intel-core-5-210h24-gb512-gb-ssd6-gb-nvidia-geforce-rtx-4050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-performance-blue-chrome-logo-mr1zu6-10210924"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2630TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15 fa2630TX Intel Core i5 14th Gen Gaming Laptop (12GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 3050, MS Office Home 2024, Mica Silver, 2.29 KG)",
+    "match_method": "fuzzy:84.7",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2630tx-intel-core-i5-14th-gen-gaming-laptop-12gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-3050-ms-office-home-2024-mica-silver-2-29-kg-/p/326934",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fa2630tx-gaming-laptop-intel-core-i5-14500hx12-gb512-gb-ssd6-gb-nvidia-geforce-rtx-3050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-mica-silver-mumkh1-10644406"
+    }
+  },
+  {
+    "sku_id": "AUTO_HP_HP_VICTUS_15_FA2617TX_IN",
+    "category": "Laptop",
+    "brand": "HP",
+    "product_name": "HP Victus 15 fa2617TX Intel Core i7 14th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 6GB Graphics, 15.6 inch 144 Hz Full HD IPS Display, NVIDIA GeForce RTX 4050, MS Office Home 2024, Mica Silver, 2.29 KG)",
+    "match_method": "fuzzy:85.9",
+    "urls": {
+      "Croma": "https://www.croma.com/hp-victus-15-fa2617tx-intel-core-i7-14th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-4050-ms-office-home-2024-mica-silver-2-29-kg-/p/326932",
+      "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fa2617tx-gaming-laptop-intel-core-i7-14650hx16-gb512-gb-ssd6-gb-nvidia-geforce-rtx-4050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-mica-silver-mumkh1-10644407"
+    }
   }
 ]
