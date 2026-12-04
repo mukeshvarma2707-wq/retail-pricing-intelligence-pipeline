@@ -83,11 +83,14 @@ jobs:
       - name: Install dbt-postgres
         run: pip install dbt-postgres
 
-      - name: Run dbt Build (Models + Tests)
+      - name: Parse DATABASE_URL for dbt
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: |
           python -c "import os, urllib.parse as u; p=u.urlparse(os.environ['DATABASE_URL']); print(f'DBT_HOST={p.hostname}\nDBT_USER={p.username}\nDBT_PASS={p.password}\nDBT_DBNAME={p.path.lstrip(\"/\")}\n')" >> $GITHUB_ENV
+
+      - name: Run dbt Build (Models + Tests)
+        run: |
           cd dbt_project
           dbt deps || true
           dbt build
