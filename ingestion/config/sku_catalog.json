@@ -412,5 +412,16 @@
       "Croma": "https://www.croma.com/hp-victus-15-fa2617tx-intel-core-i7-14th-gen-gaming-laptop-16gb-512gb-ssd-windows-11-home-6gb-graphics-15-6-inch-144-hz-full-hd-ips-display-nvidia-geforce-rtx-4050-ms-office-home-2024-mica-silver-2-29-kg-/p/326932",
       "Reliance Digital": "https://www.reliancedigital.in/product/hp-victus-15-fa2617tx-gaming-laptop-intel-core-i7-14650hx16-gb512-gb-ssd6-gb-nvidia-geforce-rtx-4050windows-11-homems-office-home-2024full-hd-396-cm-156-inch-mica-silver-mumkh1-10644407"
     }
+  },
+  {
+    "sku_id": "AUTO_LENO_LENOVO_LOQ_15AHP11_AMD_R",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "product_name": "Lenovo LOQ 15AHP11 AMD Ryzen 7 Gaming Laptop (24GB, 512GB SSD, Windows 11 Home, 8GB Graphics, 15.3 inch 165 Hz WUXGA IPS Display, NVIDIA GeForce RTX 5050, MS Office Home 2024, Luna Grey, 2.1 KG)",
+    "match_method": "model_code:15AHP11",
+    "urls": {
+      "Croma": "https://www.croma.com/lenovo-loq-15ahp11-amd-ryzen-7-gaming-laptop-24gb-512gb-ssd-windows-11-home-8gb-graphics-15-3-inch-165-hz-wuxga-ips-display-nvidia-geforce-rtx-5050-ms-office-home-2024-luna-grey-2-1-kg-/p/326320",
+      "Reliance Digital": "https://www.reliancedigital.in/product/lenovo-loq-15ahp11-83tn00e1in-gaming-laptop-amd-ryzen-7-25024-gb512-gb-ssd8-gb-nvidia-geforce-rtx-5050windows-11-homemicrosoft-365-basic-office-home-2024-lenovo-ai-nowwuxga-3886-cm-153-inch-luna-grey-mtwy6z-10615348"
+    }
   }
 ]
